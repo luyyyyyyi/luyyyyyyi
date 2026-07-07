@@ -3,7 +3,7 @@
 # 卢易 / Yi Lu
 
 **Undergraduate Student, Computer Science and Technology**  
-**University of Science and Technology of China (USTC), Class of 2024**
+**University of Science and Technology of China (USTC), 2024 Cohort**
 
 [Email](mailto:ly1234567a@mail.ustc.edu.cn) · [GitHub](https://github.com/luyyyyyyi) · [Projects](#selected-projects) · [Research Interests](#research-interests)
 
@@ -68,7 +68,7 @@ Computer organization course project implementing a pipelined CPU with cache and
 
 | Item | Details |
 | --- | --- |
-| Education | B.S. in Computer Science and Technology, USTC, Class of 2024 |
+| Education | B.S. in Computer Science and Technology, USTC, admitted in 2024 |
 | Coursework | Data Structures, Algorithms, Operating Systems, Computer Architecture, Computer Networks, Graph Theory, Algebraic Structures, Probability and Statistics |
 | Research Experience | Undergraduate intern at USTC Intelligent Networks and Systems group; reading and discussing papers on Agent & KVC, AgentVNE, MAS-to-VNE modeling, GNN/PPO topology mapping |
 | Awards | Meritorious / Successful Participant in MCM 2025; USTC Outstanding Student Scholarship Bronze Award |
