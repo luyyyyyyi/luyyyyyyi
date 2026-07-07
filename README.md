@@ -1,6 +1,6 @@
 <div align="center">
 
-# 卢易 / Yi Lu
+# 卢易 / Lu Yi
 
 **Undergraduate Student, Computer Science and Technology**  
 **University of Science and Technology of China (USTC), 2024 Cohort**
